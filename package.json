@@ -1,0 +1,7 @@
+{
+  "name": "arch-drop-lab",
+  "version": "0.7.0",
+  "type": "module",
+  "license": "BSD-3-Clause",
+  "private": true
+}
